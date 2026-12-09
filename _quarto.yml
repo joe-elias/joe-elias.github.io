@@ -1,0 +1,47 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Joe Elias"
+  site-url: https://joe-elias.github.io
+  announcement:
+    icon: info-circle
+    dismissable: true
+    content:  "**NEW** - I recently published my MS work on microplastic ingestion across terrestrial avian communities. [Read about it here](https://wilsonsociety.org/2026/12/01/guest-post-what-bird-poop-has-to-say-about-microplastic-pollution/)"
+    type: success
+    position: below-navbar
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: cv.qmd
+        text: CV
+      - href: Publications/index.qmd
+        text: Publications
+      - href: Research/index.qmd
+        text: Research
+      - href: mentoring.qmd
+        text: Mentoring
+      - href: teaching.qmd
+        text: Teaching
+      
+  page-footer:
+    left: |
+      &copy; 2026 Joseph Elias
+    right: |
+      This page is built with {{< fa brands r-project >}} and [Quarto](https://quarto.org/)
+  google-analytics: "G-E5JJNK17PJ"
+  cookie-consent: true
+  open-graph: true
+
+format:
+  html:
+    theme:
+     light: flatly
+     dark: solar
+    css: styles.css
+    toc: true
+
+editor: visual
+

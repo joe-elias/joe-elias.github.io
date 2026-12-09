@@ -1,0 +1,32 @@
+---
+title: "Joe Elias, MS"
+about:
+  template: trestles
+  image-width: 20em
+  image-shape: round
+  image: assets/images/profile.jpg
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/joe-elias
+    - text: "{{< ai google-scholar size=1x >}} Google Scholar"
+      href: https://scholar.google.com/citations?view_op=list_works&hl=en&user=AZ3fqlAAAAAJ
+    - text: "{{< ai researchgate size=1x >}} ResearchGate"
+      href: https://www.researchgate.net/profile/Joseph-Elias-5
+    - text: "{{< fa envelope >}} Email"
+      href: "mailto:jelias4@binghamton.edu | joseph.m.elias1@gmail.com"
+---
+
+::: column-page
+## About me
+
+I'm a PhD student in the Ecology and Evolutionary Biology Department at Binghamton University, where I work in [The Grames Lab for Insect Conservation and Ecology](https://elizagrames.github.io/index.html). My initial training was in wildlife management, mostly field-based, and for most of my B.S. I worked as a caretaker for my college's nature preserve and hiking trails, and in the winters I produced maple syrup and took care of the preserve's sugarbush.
+
+Since my B.S., my experience has spanned across aquatic biology, ornithology, entomology, ecotoxicology, and computational modeling, with the one through-line being my interest in contributing to species monitoring and conservation action in response to global change and environmental contaminants. Currently, I work on machine learning methods for automated recognition of insect acoustic signals to measure long-term trends in insect communities, geospatial modeling methods to help guide monitoring initiatives, and ways to capture and leverage environmental DNA to help biomonitoring for insects.
+
+## Education
+
+{{< fa graduation-cap >}} **MS Biology, 2023**<br> Bloomsburg University
+
+{{< fa graduation-cap >}} **BS Environmental Biology, 2021**<br> Keystone College
+:::

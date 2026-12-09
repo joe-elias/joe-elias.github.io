@@ -1,0 +1,28 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+search: false
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials
+
+/* Square author avatar */
+.sidebar .author__avatar img,
+.author__avatar img {
+  aspect-ratio: 1 / 1 !important;
+  object-fit: cover !important;
+  border-radius: 0 !important;   /* delete this line to keep it round */
+}
+
+/* Fill the sidebar column on desktop */
+@media (min-width: 64em) {
+  .sidebar .author__avatar img,
+  .author__avatar img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    object-position: center 20%;
+  }
+}

@@ -1,0 +1,105 @@
+---
+title: "Research"
+---
+
+## Applied passive acoustic monitoring for insects
+
+:::::: {layout="[58, -4, 38]" layout-valign="center"}
+:::: {#section1-text}
+Bioacoustics enables researchers to effectively track ecological change by measuring the natural communication signals produced by animals. Although widely used for studying birds, there is immense untapped potential for the use of bioacoustics to help monitor insects.
+
+::: {style="margin-bottom: 1.2em;"}
+:::
+
+Orthoptera play essential roles in nutrient cycling, food‑web support, and bioindication. Declines at an estimated rate of 2.1–2.7% per year in Orthoptera threaten these functions and services, yet they remain far less studied than most other taxa.
+::::
+
+::: {#section1-img}
+![](/assets/images/bug_dylan.png){width="150%"}
+:::
+::::::
+
+I am currently working on two projects: (1) Restoring a multi-decade (25 years) passive acoustic monitoring dataset (PAM) to understand long-term Orthoptera community response to environmental change in Texas, and (2) measuring the response of Orthoptera biodiversity in Louisiana bayou habitat to restoration efforts for invasive Chinese Tallow trees. Listen to one of our soundscape recordings:
+
+![](/assets/images/spectrogram.png){fig-align="center" width="100%"}
+
+<p align="center">
+
+<audio controls src="/assets/audio/soundscape.mp3" style="width: 525px; max-width: 100%;">
+
+</audio>
+
+</p>
+
+## Applied geospatial modeling to limit bias in designing ecological monitoring networks
+
+:::::: {layout="[58, -4, 38]" layout-valign="center"}
+:::: {#section2-text}
+When bias is introduced at the research design phase, it can skew inference and conservation management decisions. We developed an algorithmic approach to quantify and limit site selection bias under common geographic and environmental constraints to ensure that time, resources, and effort are not spent in vain, and that the collected data is informative to the research objective.
+
+::: {style="margin-bottom: 1.2em;"}
+:::
+
+The method can be used to establish new site networks as well as update and optimize existing networks to help better understand the resulting data. Update: I developed a <a href="https://github.com" target="_blank" rel="noopener" style="position:relative;z-index:10;color:#c9a96e;text-decoration:underline;">software package in R</a>, and a <a href="https://shinyapps.io" target="_blank" rel="noopener" style="position:relative;z-index:10;color:#c9a96e;text-decoration:underline;">Shiny App</a>, <i>siteselectr</i>, for the site selection methods.
+::::
+
+::: {#section2-img}
+![](/assets/images/logo.png){width="100%"}
+:::
+::::::
+
+## Measuring microplastic loading in terrestrial birds from non‑lethal sampling
+
+Microplastic pollution is a global problem that is increasing for a widening list of taxonomic groups and trophic levels. There is little research on microplastic loading in terrestrial birds despite their usefulness as indicators to measure the ecological effects of pollution.
+
+::: {style="margin-bottom: 1.2em;"}
+:::
+
+I tested whether microplastics were present in terrestrial birds via two methods of non-lethal sample collection: (1) necropsies using already-deceased specimens and (2) a new technique using non-invasive fecal sampling collected during bird banding.
+
+::: {style="margin-bottom: 1.2em;"}
+:::
+
+I found that bird banding with diet analysis was a comparable non-lethal approach to achieve larger datasets for monitoring immediate microplastic ingestion. Necropsy results helped us understand long-term retention in these species. Polyethylene and nylon were detected the most across samples, suggesting that most of the pollution being ingested by birds was from single-use plastics and synthetic clothing.
+
+![](/assets/images/mp_mawa.png){fig-align="center" width="75%"}
+
+## Documenting Northern Saw-whet owls breeding using passive acoustic monitoring and acoustic playback surveys
+
+:::: {layout="[68, -4, 28]" layout-valign="center"}
+::: {#section3-text}
+*Aegolius acadicus* (Northern Saw-whet owl) is an ecologically important, nocturnal, cryptic species that uses forests in Pennsylvania for stopover habitat, wintering, and breeding. The extent to which this species nests in the mixed-deciduous forests of northeastern Pennsylvania is uncertain, and probably more frequent than expected.
+
+<div style="margin-bottom: 1.2em;"></div>
+
+My work on Saw-whet owls spans two separate projects from 2020–2023: (A) I investigated how abundant natural cavities available mostly due to the recent tree mortality from Beech bark disease (BBD) in the Allegheny National Forest might have led to a lack of nest-box occupancy by Northern Saw-whet owls. Despite the lack of nest box use, I was able to document their suspected breeding activity using acoustic playback surveys across the national forest.
+:::
+
+::: {#section3-image}
+![](/assets/images/nestbox.jpg){width="100%"}
+:::
+::::
+
+:::: {layout="[68, -4, 28]" layout-valign="center" style="margin-top: 1.5em;"}
+::: {#section4-text}
+\(B) I used acoustic playback surveys and passive acoustic monitoring devices to record Saw-whet behavior across secondary forest reclaimed from historical agricultural use in Northeast Pennsylvania. Once thought to only use the land as migratory stopover habitat, this project discovered that Saw-whets also occupy land during the early breeding season and we even had incidental observations of two fledglings in the post-nesting period of the breeding season.
+
+<div style="margin-bottom: 1.2em;"></div>
+
+This confirms that the owls use the reclaimed DCNR land to breed, and using vegetation surveys we were able to better understand what habitat structure might benefit owl activity. During this time (2020–2023) I was a banding technician during the migratory season for Saw-whet owls.
+:::
+
+::: {#section4-image}
+![](/assets/images/owl.jpg){width="100%"}
+:::
+::::
+
+## Vertical Water Column Position Determines Density and Types of Microplastics in a Lentic System
+:::::: {layout="[58, -4, 38]" layout-valign="center"}
+::: {#section5-text}
+In deep stratified lakes, knowing the mechanisms determining the vertical distribution of microplastics is necessary to understand their total influence on aquatic food webs. We collected microplastics at seven depths in the water column and bottom lake sediments. We found that the the type and number of microplastics varied by depth and type, likely due to temperature-associated density differences and other natural lake processes. These findings can help further understand and manage microplastic–organism interactions across aquatic communities that undergo vertical dispersal in lentic systems (e.g., nektonic fish or daily vertical migration like zooplankton).
+:::
+::: {#section5-image}
+![](/assets/images/lake_bath.png){width="100%"}
+:::
+::::
