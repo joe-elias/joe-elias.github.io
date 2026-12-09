@@ -4,6 +4,7 @@ project:
 
 website:
   title: "Joe Elias"
+  favicon: assets/images/favicon.svg
   site-url: https://joe-elias.github.io
   announcement:
     icon: info-circle
