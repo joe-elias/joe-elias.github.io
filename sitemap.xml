@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://joe-elias.github.io/mentoring.html</loc>
-    <lastmod>2026-12-09T05:21:23.082Z</lastmod>
-  </url>
-  <url>
-    <loc>https://joe-elias.github.io/index.html</loc>
-    <lastmod>2026-12-09T05:21:23.081Z</lastmod>
-  </url>
-  <url>
-    <loc>https://joe-elias.github.io/teaching.html</loc>
-    <lastmod>2026-12-09T05:21:23.083Z</lastmod>
-  </url>
-  <url>
-    <loc>https://joe-elias.github.io/Research/index.html</loc>
-    <lastmod>2026-12-09T05:21:22.724Z</lastmod>
+    <loc>https://joe-elias.github.io/cv.html</loc>
+    <lastmod>2026-12-09T05:19:34.625Z</lastmod>
   </url>
   <url>
     <loc>https://joe-elias.github.io/Publications/index.html</loc>
-    <lastmod>2026-12-09T05:21:22.723Z</lastmod>
+    <lastmod>2026-12-09T05:19:34.462Z</lastmod>
   </url>
   <url>
-    <loc>https://joe-elias.github.io/cv.html</loc>
-    <lastmod>2026-12-09T05:21:22.982Z</lastmod>
+    <loc>https://joe-elias.github.io/index.html</loc>
+    <lastmod>2026-12-09T05:19:34.708Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joe-elias.github.io/mentoring.html</loc>
+    <lastmod>2026-12-09T05:19:34.708Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joe-elias.github.io/Research/index.html</loc>
+    <lastmod>2026-12-09T05:19:34.463Z</lastmod>
+  </url>
+  <url>
+    <loc>https://joe-elias.github.io/teaching.html</loc>
+    <lastmod>2026-12-09T05:19:34.708Z</lastmod>
   </url>
 </urlset>

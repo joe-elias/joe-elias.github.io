@@ -1,5 +1,68 @@
 [
   {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum vitae",
+    "section": "",
+    "text": "Download current CV"
+  },
+  {
+    "objectID": "Publications/index.html",
+    "href": "Publications/index.html",
+    "title": "Publications",
+    "section": "",
+    "text": "If you do not have access to any of my publications, please email me at jelias4@binghamton.edu or send a message on ResearchGate. For the most up-to-date list of publications, please check my Google Scholar."
+  },
+  {
+    "objectID": "Publications/index.html#section",
+    "href": "Publications/index.html#section",
+    "title": "Publications",
+    "section": "2026",
+    "text": "2026\nElias, J.M., Corbin, C. E., Smith, R. J., Rier, S. T., & Graham, J. M. Microplastic Loading in Terrestrial Birds from Nonlethal Sampling. The Wilson Journal of Ornithology: 1–23 (2026). https://doi.org/10.1080/15594491.2026.2725370"
+  },
+  {
+    "objectID": "Publications/index.html#section-1",
+    "href": "Publications/index.html#section-1",
+    "title": "Publications",
+    "section": "2024",
+    "text": "2024\nElias, J.M., Kibelstis, E., Desantis, T., Smith, R., Corbin, C.E. Documenting Northern Saw-Whet Owls Breeding in Mixed-Deciduous Forest. Northeastern Naturalist 31(1): 1-12. (2024). https://doi.org/10.1656/045.031.0101\nElias, J.M., Corbin, C.E. Microplastics and Terrestrial Birds: A Review of Plastic Ingestion in Ecological Linchpins. Journal of Ornithology 166: 1–8 (2024). https://doi.org/10.1007/s10336-024-02226-4"
+  },
+  {
+    "objectID": "Publications/index.html#section-2",
+    "href": "Publications/index.html#section-2",
+    "title": "Publications",
+    "section": "2023",
+    "text": "2023\nElias, J.M., Rier, S.T. Vertical Water Column Position Determines Density and Types of Microplastics in Harvey’s Lake, the Largest Natural Lake by Volume in Pennsylvania. Journal of the Pennsylvania Academy of Science 31 97(1-2): 1–10, (2023). https://doi.org/10.5325/jpennacadscie.97.1-2.0001"
+  },
+  {
+    "objectID": "Publications/index.html#section-3",
+    "href": "Publications/index.html#section-3",
+    "title": "Publications",
+    "section": "2021",
+    "text": "2021\nElias, J.M., Stoleson, S.H. Abundant Natural Cavities in a Deciduous Forest Leads to a Lack of Nest-Box Occupancy by Northern Saw-Whet Owls. Northeastern Naturalist 28(2): 202-210, (2021). [https://research.fs.usda.gov/download/treesearch/63194.pdf](https://doi.org/10.1656/045.028.0209)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Joe Elias, MS",
+    "section": "",
+    "text": "I’m a PhD student in the Ecology and Evolutionary Biology Department at Binghamton University, where I work in The Grames Lab for Insect Conservation and Ecology. My initial training was in wildlife management, mostly field-based, and for most of my B.S. I worked as a caretaker for my college’s nature preserve and hiking trails, and in the winters I produced maple syrup and took care of the preserve’s sugarbush.\nSince my B.S., my experience has spanned across aquatic biology, ornithology, entomology, ecotoxicology, and computational modeling, with the one through-line being my interest in contributing to species monitoring and conservation action in response to global change and environmental contaminants. Currently, I work on machine learning methods for automated recognition of insect acoustic signals to measure long-term trends in insect communities, geospatial modeling methods to help guide monitoring initiatives, and ways to capture and leverage environmental DNA to help biomonitoring for insects.\n\n\n\n MS Biology, 2023 Bloomsburg University\n BS Environmental Biology, 2021 Keystone College"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Joe Elias, MS",
+    "section": "",
+    "text": "I’m a PhD student in the Ecology and Evolutionary Biology Department at Binghamton University, where I work in The Grames Lab for Insect Conservation and Ecology. My initial training was in wildlife management, mostly field-based, and for most of my B.S. I worked as a caretaker for my college’s nature preserve and hiking trails, and in the winters I produced maple syrup and took care of the preserve’s sugarbush.\nSince my B.S., my experience has spanned across aquatic biology, ornithology, entomology, ecotoxicology, and computational modeling, with the one through-line being my interest in contributing to species monitoring and conservation action in response to global change and environmental contaminants. Currently, I work on machine learning methods for automated recognition of insect acoustic signals to measure long-term trends in insect communities, geospatial modeling methods to help guide monitoring initiatives, and ways to capture and leverage environmental DNA to help biomonitoring for insects."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Joe Elias, MS",
+    "section": "",
+    "text": "MS Biology, 2023 Bloomsburg University\n BS Environmental Biology, 2021 Keystone College"
+  },
+  {
     "objectID": "mentoring.html",
     "href": "mentoring.html",
     "title": "Mentoring",
@@ -33,62 +96,6 @@
     "title": "Mentoring",
     "section": "Keystone College honors program",
     "text": "Keystone College honors program\nAlex Thornton | Keystone College ’23\n\nResearch on owl nest box use and forest composition.\nAlex is currently a M.S. student at the University of Connecticut.\n\nMonika Buzcek | Keystone College ’25\n\nResearch on bird feeder visitation across different habitat composition and human disturbance. Helped start Project Feeder Watch group at Keystone College.\nMonika is currently a M.S. student at Montclair University studying American Kestrels."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Joe Elias, MS",
-    "section": "",
-    "text": "I’m a PhD student in the Ecology and Evolutionary Biology Department at Binghamton University, where I work in The Grames Lab for Insect Conservation and Ecology. My initial training was in wildlife management, mostly field-based, and for most of my B.S. I worked as a caretaker for my college’s nature preserve and hiking trails, and in the winters I produced maple syrup and took care of the preserve’s sugarbush.\nSince my B.S., my experience has spanned across aquatic biology, ornithology, entomology, ecotoxicology, and computational modeling, with the one through-line being my interest in contributing to species monitoring and conservation action in response to global change and environmental contaminants. Currently, I work on machine learning methods for automated recognition of insect acoustic signals to measure long-term trends in insect communities, geospatial modeling methods to help guide monitoring initiatives, and ways to capture and leverage environmental DNA to help biomonitoring for insects.\n\n\n\n MS Biology, 2023 Bloomsburg University\n BS Environmental Biology, 2021 Keystone College"
-  },
-  {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
-    "title": "Joe Elias, MS",
-    "section": "",
-    "text": "I’m a PhD student in the Ecology and Evolutionary Biology Department at Binghamton University, where I work in The Grames Lab for Insect Conservation and Ecology. My initial training was in wildlife management, mostly field-based, and for most of my B.S. I worked as a caretaker for my college’s nature preserve and hiking trails, and in the winters I produced maple syrup and took care of the preserve’s sugarbush.\nSince my B.S., my experience has spanned across aquatic biology, ornithology, entomology, ecotoxicology, and computational modeling, with the one through-line being my interest in contributing to species monitoring and conservation action in response to global change and environmental contaminants. Currently, I work on machine learning methods for automated recognition of insect acoustic signals to measure long-term trends in insect communities, geospatial modeling methods to help guide monitoring initiatives, and ways to capture and leverage environmental DNA to help biomonitoring for insects."
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Joe Elias, MS",
-    "section": "",
-    "text": "MS Biology, 2023 Bloomsburg University\n BS Environmental Biology, 2021 Keystone College"
-  },
-  {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
-    "section": "",
-    "text": "Every person deserves a chance to improve themselves and have access to the resources to accomplish their academic goals. As researchers and educators, we have a responsibility to ensure students succeed by creating conditions and environments where students can reach their full potential. This includes being aware of the biases and privileges we bring into our work and how they shape our expectations and decisions. As an educator I aim to build an environment where students can take intellectual risks, reflect on their progress, and develop mental dexterity in different scenarios and problems. To work towards this goal I’ve taken formal pedagogy training and grad-level pedagogy courses to benefit my teaching skills and material."
-  },
-  {
-    "objectID": "teaching.html#teaching-statement",
-    "href": "teaching.html#teaching-statement",
-    "title": "Teaching",
-    "section": "",
-    "text": "Every person deserves a chance to improve themselves and have access to the resources to accomplish their academic goals. As researchers and educators, we have a responsibility to ensure students succeed by creating conditions and environments where students can reach their full potential. This includes being aware of the biases and privileges we bring into our work and how they shape our expectations and decisions. As an educator I aim to build an environment where students can take intellectual risks, reflect on their progress, and develop mental dexterity in different scenarios and problems. To work towards this goal I’ve taken formal pedagogy training and grad-level pedagogy courses to benefit my teaching skills and material."
-  },
-  {
-    "objectID": "teaching.html#instructor-of-record",
-    "href": "teaching.html#instructor-of-record",
-    "title": "Teaching",
-    "section": "Instructor of Record",
-    "text": "Instructor of Record\nBIOL108Q Maple Sugaring, Keystone College\nBIOL4120 Conservation Biology, Keystone College"
-  },
-  {
-    "objectID": "teaching.html#teaching-assistant",
-    "href": "teaching.html#teaching-assistant",
-    "title": "Teaching",
-    "section": "Teaching Assistant",
-    "text": "Teaching Assistant\nBIOL431/531 Ecological Modeling, Binghamton University\nBIOL363 Measuring the Natural World, Binghamton University\nBIOL432 Ornithology, Commonwealth University of Pennsylvania\nBIOL301 Ecology, Commonwealth University of Pennsylvania\nBIOL181 Anatomy and Physiology II, Commonwealth University of Pennsylvania\nBIOL110 Principles of Biology, Commonwealth University of Pennsylvania"
-  },
-  {
-    "objectID": "teaching.html#adjunct-lab-instructor",
-    "href": "teaching.html#adjunct-lab-instructor",
-    "title": "Teaching",
-    "section": "Adjunct Lab Instructor",
-    "text": "Adjunct Lab Instructor\nBIOL5221 Ornithology, Keystone College\nBIOL1120 General Chemistry I, Keystone College\nCHEM1125 General Chemistry II, Keystone College"
   },
   {
     "objectID": "Research/index.html",
@@ -133,45 +140,38 @@
     "text": "Vertical Water Column Position Determines Density and Types of Microplastics in a Lentic System\n\n\n\nIn deep stratified lakes, knowing the mechanisms determining the vertical distribution of microplastics is necessary to understand their total influence on aquatic food webs. We collected microplastics at seven depths in the water column and bottom lake sediments. We found that the the type and number of microplastics varied by depth and type, likely due to temperature-associated density differences and other natural lake processes. These findings can help further understand and manage microplastic–organism interactions across aquatic communities that undergo vertical dispersal in lentic systems (e.g., nektonic fish or daily vertical migration like zooplankton)."
   },
   {
-    "objectID": "Publications/index.html",
-    "href": "Publications/index.html",
-    "title": "Publications",
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
     "section": "",
-    "text": "If you do not have access to any of my publications, please email me at jelias4@binghamton.edu or send a message on ResearchGate. For the most up-to-date list of publications, please check my Google Scholar."
+    "text": "Every person deserves a chance to improve themselves and have access to the resources to accomplish their academic goals. As researchers and educators, we have a responsibility to ensure students succeed by creating conditions and environments where students can reach their full potential. This includes being aware of the biases and privileges we bring into our work and how they shape our expectations and decisions. As an educator I aim to build an environment where students can take intellectual risks, reflect on their progress, and develop mental dexterity in different scenarios and problems. To work towards this goal I’ve taken formal pedagogy training and grad-level pedagogy courses to benefit my teaching skills and material."
   },
   {
-    "objectID": "Publications/index.html#section",
-    "href": "Publications/index.html#section",
-    "title": "Publications",
-    "section": "2026",
-    "text": "2026\nElias, J.M., Corbin, C. E., Smith, R. J., Rier, S. T., & Graham, J. M. Microplastic Loading in Terrestrial Birds from Nonlethal Sampling. The Wilson Journal of Ornithology: 1–23 (2026). https://doi.org/10.1080/15594491.2026.2725370"
-  },
-  {
-    "objectID": "Publications/index.html#section-1",
-    "href": "Publications/index.html#section-1",
-    "title": "Publications",
-    "section": "2024",
-    "text": "2024\nElias, J.M., Kibelstis, E., Desantis, T., Smith, R., Corbin, C.E. Documenting Northern Saw-Whet Owls Breeding in Mixed-Deciduous Forest. Northeastern Naturalist 31(1): 1-12. (2024). https://doi.org/10.1656/045.031.0101\nElias, J.M., Corbin, C.E. Microplastics and Terrestrial Birds: A Review of Plastic Ingestion in Ecological Linchpins. Journal of Ornithology 166: 1–8 (2024). https://doi.org/10.1007/s10336-024-02226-4"
-  },
-  {
-    "objectID": "Publications/index.html#section-2",
-    "href": "Publications/index.html#section-2",
-    "title": "Publications",
-    "section": "2023",
-    "text": "2023\nElias, J.M., Rier, S.T. Vertical Water Column Position Determines Density and Types of Microplastics in Harvey’s Lake, the Largest Natural Lake by Volume in Pennsylvania. Journal of the Pennsylvania Academy of Science 31 97(1-2): 1–10, (2023). https://doi.org/10.5325/jpennacadscie.97.1-2.0001"
-  },
-  {
-    "objectID": "Publications/index.html#section-3",
-    "href": "Publications/index.html#section-3",
-    "title": "Publications",
-    "section": "2021",
-    "text": "2021\nElias, J.M., Stoleson, S.H. Abundant Natural Cavities in a Deciduous Forest Leads to a Lack of Nest-Box Occupancy by Northern Saw-Whet Owls. Northeastern Naturalist 28(2): 202-210, (2021). [https://research.fs.usda.gov/download/treesearch/63194.pdf](https://doi.org/10.1656/045.028.0209)"
-  },
-  {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Curriculum vitae",
+    "objectID": "teaching.html#teaching-statement",
+    "href": "teaching.html#teaching-statement",
+    "title": "Teaching",
     "section": "",
-    "text": "Download current CV"
+    "text": "Every person deserves a chance to improve themselves and have access to the resources to accomplish their academic goals. As researchers and educators, we have a responsibility to ensure students succeed by creating conditions and environments where students can reach their full potential. This includes being aware of the biases and privileges we bring into our work and how they shape our expectations and decisions. As an educator I aim to build an environment where students can take intellectual risks, reflect on their progress, and develop mental dexterity in different scenarios and problems. To work towards this goal I’ve taken formal pedagogy training and grad-level pedagogy courses to benefit my teaching skills and material."
+  },
+  {
+    "objectID": "teaching.html#instructor-of-record",
+    "href": "teaching.html#instructor-of-record",
+    "title": "Teaching",
+    "section": "Instructor of Record",
+    "text": "Instructor of Record\nBIOL108Q Maple Sugaring, Keystone College\nBIOL4120 Conservation Biology, Keystone College"
+  },
+  {
+    "objectID": "teaching.html#teaching-assistant",
+    "href": "teaching.html#teaching-assistant",
+    "title": "Teaching",
+    "section": "Teaching Assistant",
+    "text": "Teaching Assistant\nBIOL431/531 Ecological Modeling, Binghamton University\nBIOL363 Measuring the Natural World, Binghamton University\nBIOL432 Ornithology, Commonwealth University of Pennsylvania\nBIOL301 Ecology, Commonwealth University of Pennsylvania\nBIOL181 Anatomy and Physiology II, Commonwealth University of Pennsylvania\nBIOL110 Principles of Biology, Commonwealth University of Pennsylvania"
+  },
+  {
+    "objectID": "teaching.html#adjunct-lab-instructor",
+    "href": "teaching.html#adjunct-lab-instructor",
+    "title": "Teaching",
+    "section": "Adjunct Lab Instructor",
+    "text": "Adjunct Lab Instructor\nBIOL5221 Ornithology, Keystone College\nBIOL1120 General Chemistry I, Keystone College\nCHEM1125 General Chemistry II, Keystone College"
   }
 ]
