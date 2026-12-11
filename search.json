@@ -1,10 +1,136 @@
 [
   {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Curriculum vitae",
+    "objectID": "mentoring.html",
+    "href": "mentoring.html",
+    "title": "Mentoring",
     "section": "",
-    "text": "Download current CV"
+    "text": "The undergraduate researchers on this project go through training for species identification and annotating spectrogram images for machine learning tools. They are helping tremendously with digitizing analog soundscape recordings, and annotating a 25-year time series of passive acoustic monitoring data to train a convolutional neural network (CNN). Resources for insect bioacoustics are sometimes hard to find. If you’re interested in our project resources, or protocol, check out our team’s website: Orthoptera Docs.\n\nCatherine Dong — ID and Annotation\nNick Goudarzi — ID and Annotation\nSofia Nastasi — ID and Annotation\nAkash Patel — ID and Annotation\nCharley Shablak — ID and Annotation\nMae Stevens — Cassette Digitization, ID and Annotation\n\nPast Cricket Crew Members\n\nIsabella Clark — ID and Annotation\nRabia Khan — ID and Annotation\nWilliam Cohen — ID and Annotation\nReilly Johnson — ID and Annotation"
+  },
+  {
+    "objectID": "mentoring.html#the-grames-lab-cricket-crew",
+    "href": "mentoring.html#the-grames-lab-cricket-crew",
+    "title": "Mentoring",
+    "section": "",
+    "text": "The undergraduate researchers on this project go through training for species identification and annotating spectrogram images for machine learning tools. They are helping tremendously with digitizing analog soundscape recordings, and annotating a 25-year time series of passive acoustic monitoring data to train a convolutional neural network (CNN). Resources for insect bioacoustics are sometimes hard to find. If you’re interested in our project resources, or protocol, check out our team’s website: Orthoptera Docs.\n\nCatherine Dong — ID and Annotation\nNick Goudarzi — ID and Annotation\nSofia Nastasi — ID and Annotation\nAkash Patel — ID and Annotation\nCharley Shablak — ID and Annotation\nMae Stevens — Cassette Digitization, ID and Annotation\n\nPast Cricket Crew Members\n\nIsabella Clark — ID and Annotation\nRabia Khan — ID and Annotation\nWilliam Cohen — ID and Annotation\nReilly Johnson — ID and Annotation"
+  },
+  {
+    "objectID": "mentoring.html#binghamton-university-honors-thesis",
+    "href": "mentoring.html#binghamton-university-honors-thesis",
+    "title": "Mentoring",
+    "section": "Binghamton University honors thesis",
+    "text": "Binghamton University honors thesis\nJennifer Slater | Binghamton University ’26 Senior\n\nThesis: Morphometric Identification of Noctuid Moths\nHelped develop ID materials for our bioacoustics research team.\nJen is currently a PhD student at Binghamton University."
+  },
+  {
+    "objectID": "mentoring.html#microplastic-counts-and-photography",
+    "href": "mentoring.html#microplastic-counts-and-photography",
+    "title": "Mentoring",
+    "section": "Microplastic counts and photography",
+    "text": "Microplastic counts and photography\nHelped count microplastics present on filters from bird GI tracts and fecal samples, as well as take photos of microplastics for measurement using ImageJ.\nEmily Martellit | Commonwealth University of Pennsylvania ’23\n\nEmily is currently as a lab technician at a microbiology lab.\n\nTatum Omlor | Commonwealth University of Pennsylvania ’23"
+  },
+  {
+    "objectID": "mentoring.html#keystone-college-honors-program",
+    "href": "mentoring.html#keystone-college-honors-program",
+    "title": "Mentoring",
+    "section": "Keystone College honors program",
+    "text": "Keystone College honors program\nAlex Thornton | Keystone College ’23\n\nResearch on owl nest box use and forest composition.\nAlex is currently a M.S. student at the University of Connecticut.\n\nMonika Buzcek | Keystone College ’25\n\nResearch on bird feeder visitation across different habitat composition and human disturbance. Helped start Project Feeder Watch group at Keystone College.\nMonika is currently a M.S. student at Montclair University studying American Kestrels."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Joe Elias, MS",
+    "section": "",
+    "text": "I’m a PhD student in the Ecology and Evolutionary Biology Department at Binghamton University, where I work in The Grames Lab for Insect Conservation and Ecology. My initial training was in wildlife management, mostly field-based, and for most of my B.S. I worked as a caretaker for my college’s nature preserve and hiking trails, and in the winters I produced maple syrup and took care of the preserve’s sugarbush.\nSince my B.S., my experience has spanned across aquatic biology, ornithology, entomology, ecotoxicology, and computational modeling, with the one through-line being my interest in contributing to species monitoring and conservation action in response to global change and environmental contaminants. Currently, I work on machine learning methods for automated recognition of insect acoustic signals to measure long-term trends in insect communities, geospatial modeling methods to help guide monitoring initiatives, and ways to capture and leverage environmental DNA to help biomonitoring for insects.\n\n\n\n MS Biology, 2023 Bloomsburg University\n BS Environmental Biology, 2021 Keystone College"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Joe Elias, MS",
+    "section": "",
+    "text": "I’m a PhD student in the Ecology and Evolutionary Biology Department at Binghamton University, where I work in The Grames Lab for Insect Conservation and Ecology. My initial training was in wildlife management, mostly field-based, and for most of my B.S. I worked as a caretaker for my college’s nature preserve and hiking trails, and in the winters I produced maple syrup and took care of the preserve’s sugarbush.\nSince my B.S., my experience has spanned across aquatic biology, ornithology, entomology, ecotoxicology, and computational modeling, with the one through-line being my interest in contributing to species monitoring and conservation action in response to global change and environmental contaminants. Currently, I work on machine learning methods for automated recognition of insect acoustic signals to measure long-term trends in insect communities, geospatial modeling methods to help guide monitoring initiatives, and ways to capture and leverage environmental DNA to help biomonitoring for insects."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Joe Elias, MS",
+    "section": "",
+    "text": "MS Biology, 2023 Bloomsburg University\n BS Environmental Biology, 2021 Keystone College"
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Every person deserves a chance to improve themselves and have access to the resources to accomplish their academic goals. As researchers and educators, we have a responsibility to ensure students succeed by creating conditions and environments where students can reach their full potential. This includes being aware of the biases and privileges we bring into our work and how they shape our expectations and decisions. As an educator I aim to build an environment where students can take intellectual risks, reflect on their progress, and develop mental dexterity in different scenarios and problems. To work towards this goal I’ve taken formal pedagogy training and grad-level pedagogy courses to benefit my teaching skills and material."
+  },
+  {
+    "objectID": "teaching.html#teaching-statement",
+    "href": "teaching.html#teaching-statement",
+    "title": "Teaching",
+    "section": "",
+    "text": "Every person deserves a chance to improve themselves and have access to the resources to accomplish their academic goals. As researchers and educators, we have a responsibility to ensure students succeed by creating conditions and environments where students can reach their full potential. This includes being aware of the biases and privileges we bring into our work and how they shape our expectations and decisions. As an educator I aim to build an environment where students can take intellectual risks, reflect on their progress, and develop mental dexterity in different scenarios and problems. To work towards this goal I’ve taken formal pedagogy training and grad-level pedagogy courses to benefit my teaching skills and material."
+  },
+  {
+    "objectID": "teaching.html#instructor-of-record",
+    "href": "teaching.html#instructor-of-record",
+    "title": "Teaching",
+    "section": "Instructor of Record",
+    "text": "Instructor of Record\nBIOL108Q Maple Sugaring, Keystone College\nBIOL4120 Conservation Biology, Keystone College"
+  },
+  {
+    "objectID": "teaching.html#teaching-assistant",
+    "href": "teaching.html#teaching-assistant",
+    "title": "Teaching",
+    "section": "Teaching Assistant",
+    "text": "Teaching Assistant\nBIOL431/531 Ecological Modeling, Binghamton University\nBIOL363 Measuring the Natural World, Binghamton University\nBIOL432 Ornithology, Commonwealth University of Pennsylvania\nBIOL301 Ecology, Commonwealth University of Pennsylvania\nBIOL181 Anatomy and Physiology II, Commonwealth University of Pennsylvania\nBIOL110 Principles of Biology, Commonwealth University of Pennsylvania"
+  },
+  {
+    "objectID": "teaching.html#adjunct-lab-instructor",
+    "href": "teaching.html#adjunct-lab-instructor",
+    "title": "Teaching",
+    "section": "Adjunct Lab Instructor",
+    "text": "Adjunct Lab Instructor\nBIOL5221 Ornithology, Keystone College\nBIOL1120 General Chemistry I, Keystone College\nCHEM1125 General Chemistry II, Keystone College"
+  },
+  {
+    "objectID": "Research/index.html",
+    "href": "Research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "Bioacoustics enables researchers to effectively track ecological change by measuring the natural communication signals produced by animals. Although widely used for studying birds, there is immense untapped potential for the use of bioacoustics to help monitor insects.\n\n\n\nOrthoptera play essential roles in nutrient cycling, food‑web support, and bioindication. Declines at an estimated rate of 2.1–2.7% per year in Orthoptera threaten these functions and services, yet they remain far less studied than most other taxa.\n\n\n \n\n\n\n\n\nOrthoptera: The original grassroots music scene\n\n\n\n\n\nI am currently working on two projects: (1) Restoring a multi-decade (25 years) passive acoustic monitoring dataset (PAM) to understand long-term Orthoptera community response to environmental change in Texas, and (2) measuring the response of Orthoptera biodiversity in Louisiana bayou habitat to restoration efforts for invasive Chinese Tallow trees. Listen to one of our soundscape recordings:"
+  },
+  {
+    "objectID": "Research/index.html#applied-passive-acoustic-monitoring-for-insects",
+    "href": "Research/index.html#applied-passive-acoustic-monitoring-for-insects",
+    "title": "Research",
+    "section": "",
+    "text": "Bioacoustics enables researchers to effectively track ecological change by measuring the natural communication signals produced by animals. Although widely used for studying birds, there is immense untapped potential for the use of bioacoustics to help monitor insects.\n\n\n\nOrthoptera play essential roles in nutrient cycling, food‑web support, and bioindication. Declines at an estimated rate of 2.1–2.7% per year in Orthoptera threaten these functions and services, yet they remain far less studied than most other taxa.\n\n\n \n\n\n\n\n\nOrthoptera: The original grassroots music scene\n\n\n\n\n\nI am currently working on two projects: (1) Restoring a multi-decade (25 years) passive acoustic monitoring dataset (PAM) to understand long-term Orthoptera community response to environmental change in Texas, and (2) measuring the response of Orthoptera biodiversity in Louisiana bayou habitat to restoration efforts for invasive Chinese Tallow trees. Listen to one of our soundscape recordings:"
+  },
+  {
+    "objectID": "Research/index.html#applied-geospatial-modeling-to-limit-bias-in-designing-ecological-monitoring-networks",
+    "href": "Research/index.html#applied-geospatial-modeling-to-limit-bias-in-designing-ecological-monitoring-networks",
+    "title": "Research",
+    "section": "Applied geospatial modeling to limit bias in designing ecological monitoring networks",
+    "text": "Applied geospatial modeling to limit bias in designing ecological monitoring networks\n\n\n\nWhen bias is introduced at the research design phase, it can skew inference and conservation management decisions. We developed an algorithmic approach to quantify and limit site selection bias under common geographic and environmental constraints to ensure that time, resources, and effort are not spent in vain, and that the collected data is informative to the research objective.\n\n\n\nThe method can be used to establish new site networks as well as update and optimize existing networks to help better understand the resulting data. Update: I developed a software package in R, and a Shiny App, siteselectr, for the site selection methods."
+  },
+  {
+    "objectID": "Research/index.html#measuring-microplastic-loading-in-terrestrial-birds-from-nonlethal-sampling",
+    "href": "Research/index.html#measuring-microplastic-loading-in-terrestrial-birds-from-nonlethal-sampling",
+    "title": "Research",
+    "section": "Measuring microplastic loading in terrestrial birds from non‑lethal sampling",
+    "text": "Measuring microplastic loading in terrestrial birds from non‑lethal sampling\nMicroplastic pollution is a global problem that is increasing for a widening list of taxonomic groups and trophic levels. There is little research on microplastic loading in terrestrial birds despite their usefulness as indicators to measure the ecological effects of pollution.\n\n\n\nI tested whether microplastics were present in terrestrial birds via two methods of non-lethal sample collection: (1) necropsies using already-deceased specimens and (2) a new technique using non-invasive fecal sampling collected during bird banding.\n\n\n\nI found that bird banding with diet analysis was a comparable non-lethal approach to achieve larger datasets for monitoring immediate microplastic ingestion. Necropsy results helped us understand long-term retention in these species. Polyethylene and nylon were detected the most across samples, suggesting that most of the pollution being ingested by birds was from single-use plastics and synthetic clothing."
+  },
+  {
+    "objectID": "Research/index.html#documenting-northern-saw-whet-owls-breeding-using-passive-acoustic-monitoring-and-acoustic-playback-surveys",
+    "href": "Research/index.html#documenting-northern-saw-whet-owls-breeding-using-passive-acoustic-monitoring-and-acoustic-playback-surveys",
+    "title": "Research",
+    "section": "Documenting Northern Saw-whet owls breeding using passive acoustic monitoring and acoustic playback surveys",
+    "text": "Documenting Northern Saw-whet owls breeding using passive acoustic monitoring and acoustic playback surveys\n\n\n\nAegolius acadicus (Northern Saw-whet owl) is an ecologically important, nocturnal, cryptic species that uses forests in Pennsylvania for stopover habitat, wintering, and breeding. The extent to which this species nests in the mixed-deciduous forests of northeastern Pennsylvania is uncertain, and probably more frequent than expected.\n\n\n\nMy work on Saw-whet owls spans two separate projects from 2020–2023: (A) I investigated how abundant natural cavities available mostly due to the recent tree mortality from Beech bark disease (BBD) in the Allegheny National Forest might have led to a lack of nest-box occupancy by Northern Saw-whet owls. Despite the lack of nest box use, I was able to document their suspected breeding activity using acoustic playback surveys across the national forest.\n\n\n \n\n\n\n\n\n\n\n\n\n(B) I used acoustic playback surveys and passive acoustic monitoring devices to record Saw-whet behavior across secondary forest reclaimed from historical agricultural use in Northeast Pennsylvania. Once thought to only use the land as migratory stopover habitat, this project discovered that Saw-whets also occupy land during the early breeding season and we even had incidental observations of two fledglings in the post-nesting period of the breeding season.\n\n\n\nThis confirms that the owls use the reclaimed DCNR land to breed, and using vegetation surveys we were able to better understand what habitat structure might benefit owl activity. During this time (2020–2023) I was a banding technician during the migratory season for Saw-whet owls."
+  },
+  {
+    "objectID": "Research/index.html#vertical-water-column-position-determines-density-and-types-of-microplastics-in-a-lentic-system",
+    "href": "Research/index.html#vertical-water-column-position-determines-density-and-types-of-microplastics-in-a-lentic-system",
+    "title": "Research",
+    "section": "Vertical Water Column Position Determines Density and Types of Microplastics in a Lentic System",
+    "text": "Vertical Water Column Position Determines Density and Types of Microplastics in a Lentic System\n\n\n\nIn deep stratified lakes, knowing the mechanisms determining the vertical distribution of microplastics is necessary to understand their total influence on aquatic food webs. We collected microplastics at seven depths in the water column and bottom lake sediments. We found that the the type and number of microplastics varied by depth and type, likely due to temperature-associated density differences and other natural lake processes. These findings can help further understand and manage microplastic–organism interactions across aquatic communities that undergo vertical dispersal in lentic systems (e.g., nektonic fish or daily vertical migration like zooplankton)."
   },
   {
     "objectID": "Publications/index.html",
@@ -42,136 +168,10 @@
     "text": "2021\nElias, J.M., Stoleson, S.H. Abundant Natural Cavities in a Deciduous Forest Leads to a Lack of Nest-Box Occupancy by Northern Saw-Whet Owls. Northeastern Naturalist 28(2): 202-210, (2021). [https://research.fs.usda.gov/download/treesearch/63194.pdf](https://doi.org/10.1656/045.028.0209)"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Joe Elias, MS",
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum vitae",
     "section": "",
-    "text": "I’m a PhD student in the Ecology and Evolutionary Biology Department at Binghamton University, where I work in The Grames Lab for Insect Conservation and Ecology. My initial training was in wildlife management, mostly field-based, and for most of my B.S. I worked as a caretaker for my college’s nature preserve and hiking trails, and in the winters I produced maple syrup and took care of the preserve’s sugarbush.\nSince my B.S., my experience has spanned across aquatic biology, ornithology, entomology, ecotoxicology, and computational modeling, with the one through-line being my interest in contributing to species monitoring and conservation action in response to global change and environmental contaminants. Currently, I work on machine learning methods for automated recognition of insect acoustic signals to measure long-term trends in insect communities, geospatial modeling methods to help guide monitoring initiatives, and ways to capture and leverage environmental DNA to help biomonitoring for insects.\n\n\n\n MS Biology, 2023 Bloomsburg University\n BS Environmental Biology, 2021 Keystone College"
-  },
-  {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
-    "title": "Joe Elias, MS",
-    "section": "",
-    "text": "I’m a PhD student in the Ecology and Evolutionary Biology Department at Binghamton University, where I work in The Grames Lab for Insect Conservation and Ecology. My initial training was in wildlife management, mostly field-based, and for most of my B.S. I worked as a caretaker for my college’s nature preserve and hiking trails, and in the winters I produced maple syrup and took care of the preserve’s sugarbush.\nSince my B.S., my experience has spanned across aquatic biology, ornithology, entomology, ecotoxicology, and computational modeling, with the one through-line being my interest in contributing to species monitoring and conservation action in response to global change and environmental contaminants. Currently, I work on machine learning methods for automated recognition of insect acoustic signals to measure long-term trends in insect communities, geospatial modeling methods to help guide monitoring initiatives, and ways to capture and leverage environmental DNA to help biomonitoring for insects."
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Joe Elias, MS",
-    "section": "",
-    "text": "MS Biology, 2023 Bloomsburg University\n BS Environmental Biology, 2021 Keystone College"
-  },
-  {
-    "objectID": "mentoring.html",
-    "href": "mentoring.html",
-    "title": "Mentoring",
-    "section": "",
-    "text": "The undergraduate researchers on this project go through training for species identification and annotating spectrogram images for machine learning tools. They are helping tremendously with digitizing analog soundscape recordings, and annotating a 25-year time series of passive acoustic monitoring data to train a convolutional neural network (CNN). Resources for insect bioacoustics are sometimes hard to find. If you’re interested in our project resources, or protocol, check out our team’s website: Orthoptera Docs.\n\nCatherine Dong — ID and Annotation\nNick Goudarzi — ID and Annotation\nSofia Nastasi — ID and Annotation\nAkash Patel — ID and Annotation\nCharley Shablak — ID and Annotation\nMae Stevens — Cassette Digitization, ID and Annotation\n\nPast Cricket Crew Members\n\nIsabella Clark — ID and Annotation\nRabia Khan — ID and Annotation\nWilliam Cohen — ID and Annotation\nReilly Johnson — ID and Annotation"
-  },
-  {
-    "objectID": "mentoring.html#the-grames-lab-cricket-crew",
-    "href": "mentoring.html#the-grames-lab-cricket-crew",
-    "title": "Mentoring",
-    "section": "",
-    "text": "The undergraduate researchers on this project go through training for species identification and annotating spectrogram images for machine learning tools. They are helping tremendously with digitizing analog soundscape recordings, and annotating a 25-year time series of passive acoustic monitoring data to train a convolutional neural network (CNN). Resources for insect bioacoustics are sometimes hard to find. If you’re interested in our project resources, or protocol, check out our team’s website: Orthoptera Docs.\n\nCatherine Dong — ID and Annotation\nNick Goudarzi — ID and Annotation\nSofia Nastasi — ID and Annotation\nAkash Patel — ID and Annotation\nCharley Shablak — ID and Annotation\nMae Stevens — Cassette Digitization, ID and Annotation\n\nPast Cricket Crew Members\n\nIsabella Clark — ID and Annotation\nRabia Khan — ID and Annotation\nWilliam Cohen — ID and Annotation\nReilly Johnson — ID and Annotation"
-  },
-  {
-    "objectID": "mentoring.html#binghamton-university-honors-thesis",
-    "href": "mentoring.html#binghamton-university-honors-thesis",
-    "title": "Mentoring",
-    "section": "Binghamton University honors thesis",
-    "text": "Binghamton University honors thesis\nJennifer Slater | Binghamton University ’26 Senior\n\nThesis: Morphometric Identification of Noctuid Moths\nHelped develop ID materials for our bioacoustics research team.\nJen is currently a PhD student at Binghamton University."
-  },
-  {
-    "objectID": "mentoring.html#microplastic-counts-and-photography",
-    "href": "mentoring.html#microplastic-counts-and-photography",
-    "title": "Mentoring",
-    "section": "Microplastic counts and photography",
-    "text": "Microplastic counts and photography\nHelped count microplastics present on filters from bird GI tracts and fecal samples, as well as take photos of microplastics for measurement using ImageJ.\nEmily Martellit | Commonwealth University of Pennsylvania ’23\n\nEmily is currently as a lab technician at a microbiology lab.\n\nTatum Omlor | Commonwealth University of Pennsylvania ’23"
-  },
-  {
-    "objectID": "mentoring.html#keystone-college-honors-program",
-    "href": "mentoring.html#keystone-college-honors-program",
-    "title": "Mentoring",
-    "section": "Keystone College honors program",
-    "text": "Keystone College honors program\nAlex Thornton | Keystone College ’23\n\nResearch on owl nest box use and forest composition.\nAlex is currently a M.S. student at the University of Connecticut.\n\nMonika Buzcek | Keystone College ’25\n\nResearch on bird feeder visitation across different habitat composition and human disturbance. Helped start Project Feeder Watch group at Keystone College.\nMonika is currently a M.S. student at Montclair University studying American Kestrels."
-  },
-  {
-    "objectID": "Research/index.html",
-    "href": "Research/index.html",
-    "title": "Research",
-    "section": "",
-    "text": "Bioacoustics enables researchers to effectively track ecological change by measuring the natural communication signals produced by animals. Although widely used for studying birds, there is immense untapped potential for the use of bioacoustics to help monitor insects.\n\n\n\nOrthoptera play essential roles in nutrient cycling, food‑web support, and bioindication. Declines at an estimated rate of 2.1–2.7% per year in Orthoptera threaten these functions and services, yet they remain far less studied than most other taxa.\n\n\n \n\n\n\n\n\n\nI am currently working on two projects: (1) Restoring a multi-decade (25 years) passive acoustic monitoring dataset (PAM) to understand long-term Orthoptera community response to environmental change in Texas, and (2) measuring the response of Orthoptera biodiversity in Louisiana bayou habitat to restoration efforts for invasive Chinese Tallow trees. Listen to one of our soundscape recordings:"
-  },
-  {
-    "objectID": "Research/index.html#applied-passive-acoustic-monitoring-for-insects",
-    "href": "Research/index.html#applied-passive-acoustic-monitoring-for-insects",
-    "title": "Research",
-    "section": "",
-    "text": "Bioacoustics enables researchers to effectively track ecological change by measuring the natural communication signals produced by animals. Although widely used for studying birds, there is immense untapped potential for the use of bioacoustics to help monitor insects.\n\n\n\nOrthoptera play essential roles in nutrient cycling, food‑web support, and bioindication. Declines at an estimated rate of 2.1–2.7% per year in Orthoptera threaten these functions and services, yet they remain far less studied than most other taxa.\n\n\n \n\n\n\n\n\n\nI am currently working on two projects: (1) Restoring a multi-decade (25 years) passive acoustic monitoring dataset (PAM) to understand long-term Orthoptera community response to environmental change in Texas, and (2) measuring the response of Orthoptera biodiversity in Louisiana bayou habitat to restoration efforts for invasive Chinese Tallow trees. Listen to one of our soundscape recordings:"
-  },
-  {
-    "objectID": "Research/index.html#applied-geospatial-modeling-to-limit-bias-in-designing-ecological-monitoring-networks",
-    "href": "Research/index.html#applied-geospatial-modeling-to-limit-bias-in-designing-ecological-monitoring-networks",
-    "title": "Research",
-    "section": "Applied geospatial modeling to limit bias in designing ecological monitoring networks",
-    "text": "Applied geospatial modeling to limit bias in designing ecological monitoring networks\n\n\n\nWhen bias is introduced at the research design phase, it can skew inference and conservation management decisions. We developed an algorithmic approach to quantify and limit site selection bias under common geographic and environmental constraints to ensure that time, resources, and effort are not spent in vain, and that the collected data is informative to the research objective.\n\n\n\nThe method can be used to establish new site networks as well as update and optimize existing networks to help better understand the resulting data. Update: I developed a software package in R, and a Shiny App, siteselectr, for the site selection methods."
-  },
-  {
-    "objectID": "Research/index.html#measuring-microplastic-loading-in-terrestrial-birds-from-nonlethal-sampling",
-    "href": "Research/index.html#measuring-microplastic-loading-in-terrestrial-birds-from-nonlethal-sampling",
-    "title": "Research",
-    "section": "Measuring microplastic loading in terrestrial birds from non‑lethal sampling",
-    "text": "Measuring microplastic loading in terrestrial birds from non‑lethal sampling\nMicroplastic pollution is a global problem that is increasing for a widening list of taxonomic groups and trophic levels. There is little research on microplastic loading in terrestrial birds despite their usefulness as indicators to measure the ecological effects of pollution.\n\n\n\nI tested whether microplastics were present in terrestrial birds via two methods of non-lethal sample collection: (1) necropsies using already-deceased specimens and (2) a new technique using non-invasive fecal sampling collected during bird banding.\n\n\n\nI found that bird banding with diet analysis was a comparable non-lethal approach to achieve larger datasets for monitoring immediate microplastic ingestion. Necropsy results helped us understand long-term retention in these species. Polyethylene and nylon were detected the most across samples, suggesting that most of the pollution being ingested by birds was from single-use plastics and synthetic clothing."
-  },
-  {
-    "objectID": "Research/index.html#documenting-northern-saw-whet-owls-breeding-using-passive-acoustic-monitoring-and-acoustic-playback-surveys",
-    "href": "Research/index.html#documenting-northern-saw-whet-owls-breeding-using-passive-acoustic-monitoring-and-acoustic-playback-surveys",
-    "title": "Research",
-    "section": "Documenting Northern Saw-whet owls breeding using passive acoustic monitoring and acoustic playback surveys",
-    "text": "Documenting Northern Saw-whet owls breeding using passive acoustic monitoring and acoustic playback surveys\n\n\n\nAegolius acadicus (Northern Saw-whet owl) is an ecologically important, nocturnal, cryptic species that uses forests in Pennsylvania for stopover habitat, wintering, and breeding. The extent to which this species nests in the mixed-deciduous forests of northeastern Pennsylvania is uncertain, and probably more frequent than expected.\n\n\n\nMy work on Saw-whet owls spans two separate projects from 2020–2023: (A) I investigated how abundant natural cavities available mostly due to the recent tree mortality from Beech bark disease (BBD) in the Allegheny National Forest might have led to a lack of nest-box occupancy by Northern Saw-whet owls. Despite the lack of nest box use, I was able to document their suspected breeding activity using acoustic playback surveys across the national forest.\n\n\n \n\n\n\n\n\n\n\n\n\n(B) I used acoustic playback surveys and passive acoustic monitoring devices to record Saw-whet behavior across secondary forest reclaimed from historical agricultural use in Northeast Pennsylvania. Once thought to only use the land as migratory stopover habitat, this project discovered that Saw-whets also occupy land during the early breeding season and we even had incidental observations of two fledglings in the post-nesting period of the breeding season.\n\n\n\nThis confirms that the owls use the reclaimed DCNR land to breed, and using vegetation surveys we were able to better understand what habitat structure might benefit owl activity. During this time (2020–2023) I was a banding technician during the migratory season for Saw-whet owls."
-  },
-  {
-    "objectID": "Research/index.html#vertical-water-column-position-determines-density-and-types-of-microplastics-in-a-lentic-system",
-    "href": "Research/index.html#vertical-water-column-position-determines-density-and-types-of-microplastics-in-a-lentic-system",
-    "title": "Research",
-    "section": "Vertical Water Column Position Determines Density and Types of Microplastics in a Lentic System",
-    "text": "Vertical Water Column Position Determines Density and Types of Microplastics in a Lentic System\n\n\n\nIn deep stratified lakes, knowing the mechanisms determining the vertical distribution of microplastics is necessary to understand their total influence on aquatic food webs. We collected microplastics at seven depths in the water column and bottom lake sediments. We found that the the type and number of microplastics varied by depth and type, likely due to temperature-associated density differences and other natural lake processes. These findings can help further understand and manage microplastic–organism interactions across aquatic communities that undergo vertical dispersal in lentic systems (e.g., nektonic fish or daily vertical migration like zooplankton)."
-  },
-  {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
-    "section": "",
-    "text": "Every person deserves a chance to improve themselves and have access to the resources to accomplish their academic goals. As researchers and educators, we have a responsibility to ensure students succeed by creating conditions and environments where students can reach their full potential. This includes being aware of the biases and privileges we bring into our work and how they shape our expectations and decisions. As an educator I aim to build an environment where students can take intellectual risks, reflect on their progress, and develop mental dexterity in different scenarios and problems. To work towards this goal I’ve taken formal pedagogy training and grad-level pedagogy courses to benefit my teaching skills and material."
-  },
-  {
-    "objectID": "teaching.html#teaching-statement",
-    "href": "teaching.html#teaching-statement",
-    "title": "Teaching",
-    "section": "",
-    "text": "Every person deserves a chance to improve themselves and have access to the resources to accomplish their academic goals. As researchers and educators, we have a responsibility to ensure students succeed by creating conditions and environments where students can reach their full potential. This includes being aware of the biases and privileges we bring into our work and how they shape our expectations and decisions. As an educator I aim to build an environment where students can take intellectual risks, reflect on their progress, and develop mental dexterity in different scenarios and problems. To work towards this goal I’ve taken formal pedagogy training and grad-level pedagogy courses to benefit my teaching skills and material."
-  },
-  {
-    "objectID": "teaching.html#instructor-of-record",
-    "href": "teaching.html#instructor-of-record",
-    "title": "Teaching",
-    "section": "Instructor of Record",
-    "text": "Instructor of Record\nBIOL108Q Maple Sugaring, Keystone College\nBIOL4120 Conservation Biology, Keystone College"
-  },
-  {
-    "objectID": "teaching.html#teaching-assistant",
-    "href": "teaching.html#teaching-assistant",
-    "title": "Teaching",
-    "section": "Teaching Assistant",
-    "text": "Teaching Assistant\nBIOL431/531 Ecological Modeling, Binghamton University\nBIOL363 Measuring the Natural World, Binghamton University\nBIOL432 Ornithology, Commonwealth University of Pennsylvania\nBIOL301 Ecology, Commonwealth University of Pennsylvania\nBIOL181 Anatomy and Physiology II, Commonwealth University of Pennsylvania\nBIOL110 Principles of Biology, Commonwealth University of Pennsylvania"
-  },
-  {
-    "objectID": "teaching.html#adjunct-lab-instructor",
-    "href": "teaching.html#adjunct-lab-instructor",
-    "title": "Teaching",
-    "section": "Adjunct Lab Instructor",
-    "text": "Adjunct Lab Instructor\nBIOL5221 Ornithology, Keystone College\nBIOL1120 General Chemistry I, Keystone College\nCHEM1125 General Chemistry II, Keystone College"
+    "text": "Download current CV"
   }
 ]
